@@ -1,13 +1,13 @@
 {
   "name": "dsh-pet-remielle-desktop",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "title": {
     "zh": "蕾米埃尔桌面桌宠",
     "en": "Remielle Desktop Pet"
   },
   "summary": {
-    "zh": "常驻 Windows 桌面的透明桌宠：真实 DSH 会话、图片与 emoji、Markdown 排版、可缩放聊天卡片，四向自适应并支持全屏让位。",
-    "en": "A transparent desktop pet for Windows: real DSH sessions, images and emoji, Markdown replies and a resizable chat card, with four-way layout and full-screen yield."
+    "zh": "蕾米埃尔桌宠：透明常驻 Windows 桌面的全帧动画桌宠，能直接在桌面上和 DSH 智能体对话、派活；支持 Markdown 回复、可缩放聊天卡片与 AI 下一步建议。",
+    "en": "Remielle desktop pet: a transparent, full-frame animated desktop companion for DeepSeek Harness on Windows, with a chat card, Markdown replies, resizable card and AI next-step suggestions."
   },
   "category": "other",
   "screenshots": [
